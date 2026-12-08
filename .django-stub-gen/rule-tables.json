@@ -4,7 +4,7 @@
   "tables": {
     "django_version": "6.1.3",
     "site_packages_path": "c:\\Users\\swathipavan\\Desktop\\DRF_LEARNIG\\env\\Lib\\site-packages",
-    "generated_at_unix_ms": 1795780217219,
+    "generated_at_unix_ms": 1796712011245,
     "core_lookups": [
       "exact",
       "iexact",

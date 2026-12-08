@@ -55,13 +55,13 @@ def studentsDetailView(request,pk):
 
 
 class Employees(APIView):
-    def get(self,request):
+    def get(self,request):#to  get an employees
         employees =Employee.objects.all()
         serializer=EmployeeSerializer(employees,many=True)
         return Response(serializer.data,status=status.HTTP_200_OK)
     
 
-    def post(self,request):
+    def post(self,request):# to create an employees
         serializer=EmployeeSerializer(data=request.data)
         if serializer.is_valid():
             serializer.save()
